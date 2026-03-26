@@ -7,7 +7,7 @@ require('dotenv').config({ path: '.env' });
 const app = express();
 const port = 3000;
 
-app.use(cors());``
+app.use(cors());
 app.use(express.json());
 
 app.use(express.static(__dirname)); 
@@ -62,7 +62,7 @@ app.post('/api/chat', async (req, res) => {
         });
 
         const result = await chat.sendMessage(message);
-        const reply = result.response.text();
+        const reply = result.response.text().replace(/\*/g, '');
 
         chatHistory.push({ role: 'user', parts: [{ text: message }] });
         chatHistory.push({ role: 'model', parts: [{ text: reply }] });
