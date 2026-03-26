@@ -81,7 +81,7 @@ app.post('/api/chat', async (req, res) => {
 });
 
 app.get('/health', (req, res) => {
-    res.json({ status: 'OK', role: 'PerpetuaAI', engine: 'Gemini 2.0 Flash' });
+    res.json({ status: 'OK', role: 'PerpetuaAI', engine: 'Gemini-2.5-Flash-Lite' });
 });
 
 app.listen(port, () => {
