@@ -88,3 +88,5 @@ app.listen(port, () => {
     console.log(`🎓 PerpetuaAI is live at http://localhost:${port}`);
     console.log(`📝 System: Senior High School Focus - UPHSD Molino`);
 });
+
+module.exports = app;
